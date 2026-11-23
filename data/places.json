@@ -14,7 +14,7 @@
   "lng": 120.4417176,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "遠東百貨嘉義FE21店停車場",
@@ -25,16 +25,12 @@
   },
   "hours": [
    [
-    630,
-    1080
-   ],
-   [
-    2070,
-    2520
-   ],
-   [
     3510,
     3960
+   ],
+   [
+    4950,
+    5400
    ],
    [
     6390,
@@ -43,14 +39,10 @@
    [
     7830,
     8280
-   ],
-   [
-    9270,
-    9720
    ]
   ],
   "rating": 4.4,
-  "rating_count": 269,
+  "rating_count": 270,
   "gprice": "$$"
  },
  {
@@ -68,7 +60,7 @@
   "lng": 120.23136720000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "南紡_永固東寧停車場",
@@ -104,7 +96,7 @@
    ]
   ],
   "rating": 3.7,
-  "rating_count": 226,
+  "rating_count": 229,
   "gprice": "$"
  },
  {
@@ -122,7 +114,7 @@
   "lng": 120.158047,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -156,7 +148,7 @@
    ]
   ],
   "rating": 4.9,
-  "rating_count": 64,
+  "rating_count": 69,
   "gprice": null
  },
  {
@@ -174,7 +166,7 @@
   "lng": 121.51994939999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "中山商圈平面停車場",
@@ -210,7 +202,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 347,
+  "rating_count": 349,
   "gprice": null
  },
  {
@@ -228,7 +220,7 @@
   "lng": 120.20681429999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南小北商場站停車場",
@@ -268,7 +260,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1367,
+  "rating_count": 1370,
   "gprice": "$$"
  },
  {
@@ -286,7 +278,7 @@
   "lng": 120.19877439999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "西門圓環停車場",
@@ -326,7 +318,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2762,
+  "rating_count": 2783,
   "gprice": "$"
  },
  {
@@ -344,7 +336,7 @@
   "lng": 121.5443012,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "俥亭停車場",
@@ -398,7 +390,7 @@
   "lng": 121.24598170000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "竹圍漁港停車場（漁港北路、彩虹橋）",
@@ -442,7 +434,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3859,
+  "rating_count": 3868,
   "gprice": "$$$"
  },
  {
@@ -460,7 +452,7 @@
   "lng": 120.16477130000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "民權路四段北側抽水站停車場",
@@ -492,7 +484,7 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 136,
+  "rating_count": 137,
   "gprice": "$"
  },
  {
@@ -510,7 +502,7 @@
   "lng": 120.4387009,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "福興鄉大地第一停車場P",
@@ -542,7 +534,7 @@
    ]
   ],
   "rating": 5,
-  "rating_count": 154,
+  "rating_count": 161,
   "gprice": "$$"
  },
  {
@@ -560,7 +552,7 @@
   "lng": 121.7733156,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新平溪煤礦博物園區停車場",
@@ -580,7 +572,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 108,
+  "rating_count": 110,
   "gprice": null
  },
  {
@@ -598,7 +590,7 @@
   "lng": 121.53188080000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 天母傑仕堡站",
@@ -648,7 +640,7 @@
   "lng": 121.52342669999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "好庭車停車場",
@@ -699,8 +691,8 @@
     9960
    ]
   ],
-  "rating": 4.2,
-  "rating_count": 125,
+  "rating": 4.1,
+  "rating_count": 119,
   "gprice": "$$$"
  },
  {
@@ -718,7 +710,7 @@
   "lng": 120.252838,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -754,7 +746,7 @@
    ]
   ],
   "rating": 5,
-  "rating_count": 5244,
+  "rating_count": 5252,
   "gprice": "$$"
  },
  {
@@ -772,7 +764,7 @@
   "lng": 121.21107789999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "羊世界教學休閒牧場停車場",
@@ -832,7 +824,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3621,
+  "rating_count": 3642,
   "gprice": "$$$"
  },
  {
@@ -850,7 +842,7 @@
   "lng": 120.19085210000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -882,7 +874,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 570,
+  "rating_count": 571,
   "gprice": "$$"
  },
  {
@@ -900,7 +892,7 @@
   "lng": 121.9234797,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "歐特儀-貢寮澳底公園地下停車場(近澳底國小、夜市、澳仔漁港)",
@@ -936,7 +928,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2791,
+  "rating_count": 2798,
   "gprice": "$$$"
  },
  {
@@ -954,7 +946,7 @@
   "lng": 120.2094154,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南市忠烈祠停車場",
@@ -1004,7 +996,7 @@
   "lng": 120.1971506,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "鼎富發機車停車場",
@@ -1072,7 +1064,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 294,
+  "rating_count": 295,
   "gprice": "$$"
  },
  {
@@ -1090,7 +1082,7 @@
   "lng": 120.21941009999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 成大醫院復健部站 (機車停車場)",
@@ -1126,7 +1118,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 188,
+  "rating_count": 191,
   "gprice": "$$$$"
  },
  {
@@ -1144,7 +1136,7 @@
   "lng": 120.2062361,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-台南忠義(全聯)站",
@@ -1184,7 +1176,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 1005,
+  "rating_count": 1006,
   "gprice": "$$$"
  },
  {
@@ -1202,7 +1194,7 @@
   "lng": 121.75390739999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "康是美停車位LW",
@@ -1234,7 +1226,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 845,
+  "rating_count": 846,
   "gprice": "$$$"
  },
  {
@@ -1252,7 +1244,7 @@
   "lng": 121.4982169,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 梧州街停車場",
@@ -1292,7 +1284,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 4945,
+  "rating_count": 4954,
   "gprice": "$"
  },
  {
@@ -1310,7 +1302,7 @@
   "lng": 120.2175553,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 臺南一中體育館停車場",
@@ -1360,7 +1352,7 @@
   "lng": 121.50362279999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -1414,7 +1406,7 @@
   "lng": 120.1981333,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -1468,7 +1460,7 @@
   "lng": 120.20666910000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "開基玉皇宮停車場",
@@ -1504,7 +1496,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4109,
+  "rating_count": 4116,
   "gprice": null
  },
  {
@@ -1522,7 +1514,7 @@
   "lng": 120.20059090000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -1562,7 +1554,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 209,
+  "rating_count": 211,
   "gprice": null
  },
  {
@@ -1580,7 +1572,7 @@
   "lng": 120.20668649999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "府中街停車場",
@@ -1612,7 +1604,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2126,
+  "rating_count": 2129,
   "gprice": null
  },
  {
@@ -1630,7 +1622,7 @@
   "lng": 120.1995184,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -1666,7 +1658,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 485,
+  "rating_count": 487,
   "gprice": "$$"
  },
  {
@@ -1684,7 +1676,7 @@
   "lng": 120.2000633,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南中正路停車場",
@@ -1742,7 +1734,7 @@
   "lng": 120.46218940000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "玉井農會停車場",
@@ -1778,7 +1770,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1858,
+  "rating_count": 1859,
   "gprice": "$"
  },
  {
@@ -1796,7 +1788,7 @@
   "lng": 120.19927290000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南U.I.J HOTEL & HOSTEL停車場 假日房客優先",
@@ -1832,7 +1824,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1210,
+  "rating_count": 1216,
   "gprice": "$"
  },
  {
@@ -1850,7 +1842,7 @@
   "lng": 120.20696949999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 台南興濟站",
@@ -1904,7 +1896,7 @@
   "lng": 120.2599434,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "三大牛肉停車場",
@@ -1964,7 +1956,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4044,
+  "rating_count": 4052,
   "gprice": "$$$"
  },
  {
@@ -1982,7 +1974,7 @@
   "lng": 120.21043789999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "府連停車場",
@@ -2018,7 +2010,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 849,
+  "rating_count": 850,
   "gprice": "$$"
  },
  {
@@ -2036,7 +2028,7 @@
   "lng": 120.4777215,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "虎頭山第一停車場",
@@ -2072,7 +2064,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 1088,
+  "rating_count": 1090,
   "gprice": null
  },
  {
@@ -2090,7 +2082,7 @@
   "lng": 121.53002909999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "安和吉林站停車場",
@@ -2158,7 +2150,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 1135,
+  "rating_count": 1136,
   "gprice": "$"
  },
  {
@@ -2176,7 +2168,7 @@
   "lng": 121.6204616,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "益彩國際深坑停車場",
@@ -2242,7 +2234,7 @@
   "lng": 121.52370739999999,
   "status": "CLOSED_TEMPORARILY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-捷運芝山站",
@@ -2271,7 +2263,7 @@
   "lng": 120.17283859999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ViVi PARK安平路二站停車場",
@@ -2329,7 +2321,7 @@
   "lng": 120.21014280000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "日月亭中西萬昌街 uTagGo",
@@ -2383,7 +2375,7 @@
   "lng": 121.5483811,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "皇翔敦南站停車場",
@@ -2441,7 +2433,7 @@
   "lng": 120.19597519999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ClTY.PARKlNG城市車旅停車場（臺南市海安路地下停車場2）",
@@ -2477,7 +2469,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2260,
+  "rating_count": 2264,
   "gprice": null
  },
  {
@@ -2495,7 +2487,7 @@
   "lng": 120.1995163,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南中正路停車場",
@@ -2535,7 +2527,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 224,
+  "rating_count": 226,
   "gprice": "$$"
  },
  {
@@ -2553,7 +2545,7 @@
   "lng": 120.200765,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4.7,
@@ -2575,7 +2567,7 @@
   "lng": 120.20073499999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "西門圓環停車場",
@@ -2633,7 +2625,7 @@
   "lng": 120.2098047,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "青年路東市場公有機車停車場",
@@ -2687,7 +2679,7 @@
   "lng": 120.2098047,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "青年路東市場公有機車停車場",
@@ -2741,7 +2733,7 @@
   "lng": 120.193764,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南大仁街停車場",
@@ -2811,7 +2803,7 @@
   "lng": 120.1953013,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 海安站",
@@ -2847,7 +2839,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 1449,
+  "rating_count": 1453,
   "gprice": "$"
  },
  {
@@ -2865,7 +2857,7 @@
   "lng": 120.2049991,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣大車位-台南中西民生路停車場 天壇",
@@ -2905,7 +2897,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2693,
+  "rating_count": 2697,
   "gprice": "$"
  },
  {
@@ -2923,7 +2915,7 @@
   "lng": 120.1688957,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ViVi PARK安平路一站停車場",
@@ -2963,7 +2955,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 14415,
+  "rating_count": 14434,
   "gprice": "$"
  },
  {
@@ -2981,7 +2973,7 @@
   "lng": 120.2053353,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南大遠百公園店停車場",
@@ -3031,7 +3023,7 @@
   "lng": 120.20533019999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南大遠百公園店停車場",
@@ -3067,7 +3059,7 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 9130,
+  "rating_count": 9296,
   "gprice": "$$"
  },
  {
@@ -3085,7 +3077,7 @@
   "lng": 120.1992131,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南U.I.J HOTEL & HOSTEL停車場 假日房客優先",
@@ -3139,7 +3131,7 @@
   "lng": 120.204125,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "忠義國小付費路外停車場",
@@ -3175,7 +3167,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 6829,
+  "rating_count": 6835,
   "gprice": "$"
  },
  {
@@ -3193,7 +3185,7 @@
   "lng": 120.1963043,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "友愛街機車停車場",
@@ -3233,7 +3225,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 978,
+  "rating_count": 979,
   "gprice": "$"
  },
  {
@@ -3251,7 +3243,7 @@
   "lng": 120.2055505,
   "status": "CLOSED_TEMPORARILY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "友愛街機車停車場",
@@ -3280,7 +3272,7 @@
   "lng": 120.19886399999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -3312,7 +3304,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2248,
+  "rating_count": 2253,
   "gprice": "$"
  },
  {
@@ -3330,7 +3322,7 @@
   "lng": 120.19315510000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南大仁街停車場",
@@ -3380,7 +3372,7 @@
   "lng": 120.2100088,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "月租套房/員工宿舍/實習月租",
@@ -3430,7 +3422,7 @@
   "lng": 120.21142599999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南北安二站停車場",
@@ -3470,7 +3462,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 1941,
+  "rating_count": 1952,
   "gprice": "$$$"
  },
  {
@@ -3488,7 +3480,7 @@
   "lng": 120.19955639999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南中正路停車場",
@@ -3528,7 +3520,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 5597,
+  "rating_count": 5609,
   "gprice": "$$$"
  },
  {
@@ -3546,7 +3538,7 @@
   "lng": 120.19624060000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ClTY.PARKlNG城市車旅停車場（臺南市海安路地下停車場2）",
@@ -3578,7 +3570,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 3279,
+  "rating_count": 3288,
   "gprice": "$"
  },
  {
@@ -3594,9 +3586,9 @@
   "addr": "700臺南市中西區藥王里民族路三段89號",
   "lat": 22.998365099999997,
   "lng": 120.1969598,
-  "status": "OPERATIONAL",
+  "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -3605,34 +3597,9 @@
    "lng": 120.198446,
    "m": 153
   },
-  "hours": [
-   [
-    1020,
-    1440
-   ],
-   [
-    3900,
-    4320
-   ],
-   [
-    5340,
-    5760
-   ],
-   [
-    6780,
-    7200
-   ],
-   [
-    8220,
-    8640
-   ],
-   [
-    9660,
-    0
-   ]
-  ],
+  "hours": null,
   "rating": 3.9,
-  "rating_count": 5280,
+  "rating_count": 5281,
   "gprice": "$"
  },
  {
@@ -3650,7 +3617,7 @@
   "lng": 120.15361229999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "鹽神白沙灘停車場",
@@ -3686,7 +3653,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 182,
+  "rating_count": 183,
   "gprice": "$$"
  },
  {
@@ -3704,7 +3671,7 @@
   "lng": 120.26114419999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "柏旭交通",
@@ -3756,7 +3723,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 11165,
+  "rating_count": 11177,
   "gprice": "$$$"
  },
  {
@@ -3774,7 +3741,7 @@
   "lng": 120.21944320000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-台南林森場",
@@ -3803,7 +3770,7 @@
   "lng": 120.1924061,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "高雄白灰王",
@@ -3839,7 +3806,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1979,
+  "rating_count": 1981,
   "gprice": "$"
  },
  {
@@ -3857,7 +3824,7 @@
   "lng": 120.20195659999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -3897,7 +3864,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 1293,
+  "rating_count": 1295,
   "gprice": "$"
  },
  {
@@ -3915,7 +3882,7 @@
   "lng": 120.2036072,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "樹林街二段254號旁臨時免費公有機車停車場",
@@ -3938,8 +3905,8 @@
     3960
    ],
    [
-    4980,
-    5400
+    6420,
+    6840
    ],
    [
     7860,
@@ -3951,7 +3918,7 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 276,
+  "rating_count": 278,
   "gprice": "$$"
  },
  {
@@ -3969,7 +3936,7 @@
   "lng": 120.20564489999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "南門路231巷停車場",
@@ -4009,7 +3976,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 669,
+  "rating_count": 671,
   "gprice": null
  },
  {
@@ -4027,7 +3994,7 @@
   "lng": 120.207411,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "健康路一段133巷收費停車場",
@@ -4059,7 +4026,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 811,
+  "rating_count": 816,
   "gprice": "$$"
  },
  {
@@ -4077,7 +4044,7 @@
   "lng": 120.20331219999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "統舜財經大廈停車場",
@@ -4127,7 +4094,7 @@
   "lng": 120.20113049999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "暖時嚼旅 旅客專用付費停車場 ( 平日收費300/天.假日收費400/天)",
@@ -4138,7 +4105,7 @@
   },
   "hours": null,
   "rating": 4.5,
-  "rating_count": 69,
+  "rating_count": 70,
   "gprice": "$$$$"
  },
  {
@@ -4156,7 +4123,7 @@
   "lng": 120.19891179999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -4206,7 +4173,7 @@
   "lng": 120.2024869,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "全美戲院對面停車場",
@@ -4254,7 +4221,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 1385,
+  "rating_count": 1398,
   "gprice": "$$$$"
  },
  {
@@ -4272,7 +4239,7 @@
   "lng": 120.1645432,
   "status": "CLOSED_TEMPORARILY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "安平老街停車場",
@@ -4301,7 +4268,7 @@
   "lng": 120.2287994,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ViVi PARK 台南東安路停車場",
@@ -4351,7 +4318,7 @@
   "lng": 121.07966309999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新埔鎮公有停車場",
@@ -4386,8 +4353,8 @@
     9420
    ]
   ],
-  "rating": 4.6,
-  "rating_count": 151,
+  "rating": 4.5,
+  "rating_count": 152,
   "gprice": null
  },
  {
@@ -4405,7 +4372,7 @@
   "lng": 120.2963047,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "亞洲電腦十全停車場",
@@ -4463,7 +4430,7 @@
   "lng": 121.51659450000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "南昌停車場",
@@ -4531,7 +4498,7 @@
    ]
   ],
   "rating": 3.7,
-  "rating_count": 626,
+  "rating_count": 629,
   "gprice": "$"
  },
  {
@@ -4549,7 +4516,7 @@
   "lng": 121.53410199999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "公館新館大樓停車場",
@@ -4585,7 +4552,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2183,
+  "rating_count": 2187,
   "gprice": "$"
  },
  {
@@ -4603,7 +4570,7 @@
   "lng": 121.18396439999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -4633,7 +4600,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 3073,
+  "rating_count": 3090,
   "gprice": "$$"
  },
  {
@@ -4651,7 +4618,7 @@
   "lng": 120.7683729,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "賴新魁麵館專用停車場一",
@@ -4691,7 +4658,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 10280,
+  "rating_count": 10287,
   "gprice": "$"
  },
  {
@@ -4709,7 +4676,7 @@
   "lng": 121.56547180000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "迦美-市府站停車場",
@@ -4761,7 +4728,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 1724,
+  "rating_count": 1727,
   "gprice": "$$$"
  },
  {
@@ -4779,7 +4746,7 @@
   "lng": 120.16095709999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "古堡街 122 巷路外停車場",
@@ -4829,7 +4796,7 @@
   "lng": 120.19710479999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南民生路第2停車場",
@@ -4869,7 +4836,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 7125,
+  "rating_count": 7130,
   "gprice": null
  },
  {
@@ -4887,7 +4854,7 @@
   "lng": 120.1951957,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南保安郡西停車場",
@@ -4945,7 +4912,7 @@
   "lng": 120.19748009999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "鼎富發機車停車場",
@@ -4981,7 +4948,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 918,
+  "rating_count": 924,
   "gprice": "$$"
  },
  {
@@ -4999,7 +4966,7 @@
   "lng": 120.20138499999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "暖時嚼旅 旅客專用付費停車場 ( 平日收費300/天.假日收費400/天)",
@@ -5035,7 +5002,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 2094,
+  "rating_count": 2095,
   "gprice": "$"
  },
  {
@@ -5053,7 +5020,7 @@
   "lng": 120.2074439,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "臺南轉運站大型車收費路外停車場(請由公園北路進出)",
@@ -5085,7 +5052,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 5870,
+  "rating_count": 5882,
   "gprice": "$$"
  },
  {
@@ -5103,7 +5070,7 @@
   "lng": 120.1930748,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南大仁街停車場",
@@ -5163,7 +5130,7 @@
    ]
   ],
   "rating": 3.7,
-  "rating_count": 3355,
+  "rating_count": 3357,
   "gprice": "$"
  },
  {
@@ -5181,7 +5148,7 @@
   "lng": 120.19778389999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "俥亭停車場(西門場)",
@@ -5221,7 +5188,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3771,
+  "rating_count": 3780,
   "gprice": "$"
  },
  {
@@ -5239,7 +5206,7 @@
   "lng": 120.1946833,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "食光宴大福願景店-專屬停車場",
@@ -5293,7 +5260,7 @@
   "lng": 120.16194599999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 台南安平運河站",
@@ -5351,7 +5318,7 @@
   "lng": 120.19343710000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "文賢路365巷路外停車場",
@@ -5391,7 +5358,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 2990,
+  "rating_count": 2996,
   "gprice": "$"
  },
  {
@@ -5409,7 +5376,7 @@
   "lng": 120.12578719999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-台南土城(全聯)站",
@@ -5450,7 +5417,7 @@
   ],
   "rating": 4.8,
   "rating_count": 193,
-  "gprice": "$$$"
+  "gprice": "$$$$"
  },
  {
   "name": "水仙宮三兄弟魚湯店",
@@ -5467,7 +5434,7 @@
   "lng": 120.19851860000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "168Parking (國華室內停車場)",
@@ -5527,7 +5494,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1474,
+  "rating_count": 1476,
   "gprice": "$$"
  },
  {
@@ -5545,7 +5512,7 @@
   "lng": 120.19565,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南和平街停車場",
@@ -5595,7 +5562,7 @@
   "lng": 120.26288509999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南永康大勇路【月租】停車場",
@@ -5635,7 +5602,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1317,
+  "rating_count": 1319,
   "gprice": null
  },
  {
@@ -5653,7 +5620,7 @@
   "lng": 120.20164439999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "全美戲院對面停車場",
@@ -5689,7 +5656,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 457,
+  "rating_count": 459,
   "gprice": null
  },
  {
@@ -5707,7 +5674,7 @@
   "lng": 120.226532,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南東門路二段第3停車場",
@@ -5736,7 +5703,7 @@
   "lng": 120.1829269,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣大車位—台南平通路場",
@@ -5768,7 +5735,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 6182,
+  "rating_count": 6183,
   "gprice": null
  },
  {
@@ -5786,7 +5753,7 @@
   "lng": 120.16971789999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 (台南安平運河二站)",
@@ -5822,7 +5789,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 23379,
+  "rating_count": 23405,
   "gprice": "$$"
  },
  {
@@ -5840,7 +5807,7 @@
   "lng": 120.16775959999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -5898,7 +5865,7 @@
   "lng": 120.12591030000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-台南土城(全聯)站",
@@ -5934,7 +5901,7 @@
    ]
   ],
   "rating": 5,
-  "rating_count": 4940,
+  "rating_count": 4948,
   "gprice": "$$$$"
  },
  {
@@ -5952,7 +5919,7 @@
   "lng": 120.1308864,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-台南土城(全聯)站",
@@ -6004,7 +5971,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3053,
+  "rating_count": 3061,
   "gprice": "$$$"
  },
  {
@@ -6022,7 +5989,7 @@
   "lng": 120.232703,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "永固便利停車股份有限公司",
@@ -6062,7 +6029,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 25992,
+  "rating_count": 26013,
   "gprice": null
  },
  {
@@ -6080,7 +6047,7 @@
   "lng": 120.1641905,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "民權路四段北側抽水站停車場",
@@ -6092,23 +6059,23 @@
   "hours": [
    [
     4920,
-    5250
+    5220
    ],
    [
     6360,
-    6690
+    6660
    ],
    [
     7800,
-    8130
+    8100
    ],
    [
     9240,
-    9570
+    9540
    ]
   ],
   "rating": 4.8,
-  "rating_count": 1407,
+  "rating_count": 1410,
   "gprice": "$$$"
  },
  {
@@ -6126,7 +6093,7 @@
   "lng": 120.19515369999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南保安郡西停車場",
@@ -6162,7 +6129,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1873,
+  "rating_count": 1874,
   "gprice": "$"
  },
  {
@@ -6180,7 +6147,7 @@
   "lng": 120.19446689999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "食光宴大福願景店-專屬停車場",
@@ -6234,7 +6201,7 @@
   "lng": 120.1784397,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "佳里新生停車場",
@@ -6266,7 +6233,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2262,
+  "rating_count": 2265,
   "gprice": "$$"
  },
  {
@@ -6284,7 +6251,7 @@
   "lng": 120.19984219999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台南市友愛市場 停車場",
@@ -6316,7 +6283,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1890,
+  "rating_count": 1895,
   "gprice": "$"
  },
  {
@@ -6334,7 +6301,7 @@
   "lng": 120.2575081,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-台南永明場",
@@ -6366,7 +6333,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2810,
+  "rating_count": 2814,
   "gprice": "$$"
  },
  {
@@ -6384,7 +6351,7 @@
   "lng": 120.19484779999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南海安路一段停車場",
@@ -6412,7 +6379,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 4811,
+  "rating_count": 4814,
   "gprice": "$"
  },
  {
@@ -6430,7 +6397,7 @@
   "lng": 120.20377570000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "忠義國小付費路外停車場",
@@ -6470,7 +6437,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 1516,
+  "rating_count": 1519,
   "gprice": "$"
  },
  {
@@ -6488,7 +6455,7 @@
   "lng": 120.20727679999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "府中街停車場",
@@ -6520,7 +6487,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 318,
+  "rating_count": 319,
   "gprice": "$$$"
  },
  {
@@ -6538,7 +6505,7 @@
   "lng": 120.1814495,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "日月亭萬年六街停車場",
@@ -6574,7 +6541,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 446,
+  "rating_count": 448,
   "gprice": "$"
  },
  {
@@ -6592,7 +6559,7 @@
   "lng": 120.2214137,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 開南站",
@@ -6632,7 +6599,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3700,
+  "rating_count": 3707,
   "gprice": "$"
  },
  {
@@ -6650,7 +6617,7 @@
   "lng": 120.1958374,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "百里亭台南永華場",
@@ -6679,7 +6646,7 @@
   "lng": 120.19574670000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南海安路一段停車場",
@@ -6711,7 +6678,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1080,
+  "rating_count": 1082,
   "gprice": "$"
  },
  {
@@ -6729,7 +6696,7 @@
   "lng": 120.19393389999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車處",
@@ -6761,7 +6728,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2326,
+  "rating_count": 2328,
   "gprice": "$"
  },
  {
@@ -6779,7 +6746,7 @@
   "lng": 120.19330839999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南大仁街停車場",
@@ -6815,7 +6782,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3380,
+  "rating_count": 3382,
   "gprice": "$"
  },
  {
@@ -6833,7 +6800,7 @@
   "lng": 120.19604760000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "鼎富發機車停車場",
@@ -6869,7 +6836,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 913,
+  "rating_count": 915,
   "gprice": "$$"
  },
  {
@@ -6887,7 +6854,7 @@
   "lng": 120.19662299999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -6923,7 +6890,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1296,
+  "rating_count": 1300,
   "gprice": "$$"
  },
  {
@@ -6941,7 +6908,7 @@
   "lng": 120.19613779999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 海安站",
@@ -6977,7 +6944,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 7131,
+  "rating_count": 7138,
   "gprice": "$"
  },
  {
@@ -6995,7 +6962,7 @@
   "lng": 120.19446099999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南保安郡西停車場",
@@ -7031,7 +6998,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 2154,
+  "rating_count": 2157,
   "gprice": "$$"
  },
  {
@@ -7049,7 +7016,7 @@
   "lng": 120.19326339999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "河中街路外停車場",
@@ -7081,7 +7048,7 @@
    ]
   ],
   "rating": 3.6,
-  "rating_count": 342,
+  "rating_count": 343,
   "gprice": "$$$"
  },
  {
@@ -7099,7 +7066,7 @@
   "lng": 120.1614754,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 台南安平運河站",
@@ -7135,7 +7102,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 9343,
+  "rating_count": 9355,
   "gprice": "$$"
  },
  {
@@ -7153,7 +7120,7 @@
   "lng": 120.19645249999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-台南大德場",
@@ -7185,7 +7152,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 478,
+  "rating_count": 479,
   "gprice": "$$"
  },
  {
@@ -7203,7 +7170,7 @@
   "lng": 120.19410740000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 台南保安郡西停車場",
@@ -7243,7 +7210,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 2036,
+  "rating_count": 2040,
   "gprice": "$"
  },
  {
@@ -7261,7 +7228,7 @@
   "lng": 121.50285489999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 浩瀚運創西門館停車場",
@@ -7301,7 +7268,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 7298,
+  "rating_count": 7317,
   "gprice": "$$$"
  },
  {
@@ -7319,7 +7286,7 @@
   "lng": 121.54668129999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣銀行教育訓練中心假日停車場",
@@ -7359,7 +7326,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3615,
+  "rating_count": 3621,
   "gprice": "$$"
  },
  {
@@ -7377,7 +7344,7 @@
   "lng": 121.56289640000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "松山文創園區東側自行車停車場",
@@ -7417,7 +7384,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 374,
+  "rating_count": 372,
   "gprice": "$$"
  },
  {
@@ -7435,7 +7402,7 @@
   "lng": 121.47131739999999,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 3.6,
@@ -7457,7 +7424,7 @@
   "lng": 121.2870385,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "湳仔溝停車場",
@@ -7497,7 +7464,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4885,
+  "rating_count": 4935,
   "gprice": "$$$"
  },
  {
@@ -7515,7 +7482,7 @@
   "lng": 121.50311200000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "北投溫泉運動館停車場",
@@ -7555,7 +7522,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2044,
+  "rating_count": 2045,
   "gprice": "$"
  },
  {
@@ -7573,7 +7540,7 @@
   "lng": 121.4984444,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-捷運北投站",
@@ -7605,7 +7572,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1814,
+  "rating_count": 1818,
   "gprice": null
  },
  {
@@ -7623,7 +7590,7 @@
   "lng": 121.52241359999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "老爺大酒店停車場",
@@ -7663,7 +7630,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1039,
+  "rating_count": 1042,
   "gprice": "$$"
  },
  {
@@ -7681,7 +7648,7 @@
   "lng": 121.5299031,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "USPACE 共享車位 (金華街)",
@@ -7693,35 +7660,35 @@
   "hours": [
    [
     540,
-    1230
+    1170
    ],
    [
     1980,
-    2670
+    2610
    ],
    [
     3420,
-    4110
+    4050
    ],
    [
     4860,
-    5550
+    5490
    ],
    [
     6300,
-    6990
+    6930
    ],
    [
     7740,
-    8430
+    8370
    ],
    [
     9180,
-    9870
+    9810
    ]
   ],
   "rating": 4.6,
-  "rating_count": 2529,
+  "rating_count": 2579,
   "gprice": "$$"
  },
  {
@@ -7739,7 +7706,7 @@
   "lng": 121.5410526,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "五常國小臨時停車場",
@@ -7779,7 +7746,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 1914,
+  "rating_count": 1917,
   "gprice": "$$$"
  },
  {
@@ -7797,7 +7764,7 @@
   "lng": 121.62133449999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "舊莊公園平面停車場（24）",
@@ -7833,7 +7800,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 221,
+  "rating_count": 222,
   "gprice": "$"
  },
  {
@@ -7851,7 +7818,7 @@
   "lng": 121.566262,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嶼山食光停車埸",
@@ -7883,7 +7850,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 1239,
+  "rating_count": 1240,
   "gprice": "$$"
  },
  {
@@ -7901,7 +7868,7 @@
   "lng": 121.51091799999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "宏達昌吉停車場",
@@ -7941,7 +7908,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1428,
+  "rating_count": 1431,
   "gprice": "$"
  },
  {
@@ -7959,7 +7926,7 @@
   "lng": 121.53773229999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "洛碁南京停車場",
@@ -7998,8 +7965,8 @@
     10050
    ]
   ],
-  "rating": 4.2,
-  "rating_count": 2897,
+  "rating": 4.3,
+  "rating_count": 2906,
   "gprice": "$$$"
  },
  {
@@ -8017,7 +7984,7 @@
   "lng": 121.3615348,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "A9林口站轉乘停車場(應安168)",
@@ -8057,7 +8024,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 9316,
+  "rating_count": 9342,
   "gprice": "$$$"
  },
  {
@@ -8075,7 +8042,7 @@
   "lng": 121.54128739999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 JR 東日本大飯店站",
@@ -8133,7 +8100,7 @@
   "lng": 121.52230909999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "成功高中運動中心",
@@ -8165,7 +8132,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 956,
+  "rating_count": 957,
   "gprice": "$"
  },
  {
@@ -8183,7 +8150,7 @@
   "lng": 121.2730895,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "老地方客家菜停車場",
@@ -8223,7 +8190,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 4579,
+  "rating_count": 4585,
   "gprice": "$$$"
  },
  {
@@ -8241,7 +8208,7 @@
   "lng": 121.56793139999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "西湖市場地下停車場",
@@ -8293,7 +8260,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2345,
+  "rating_count": 2347,
   "gprice": "$$"
  },
  {
@@ -8311,7 +8278,7 @@
   "lng": 121.51502900000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 重慶南路三段停車場",
@@ -8379,7 +8346,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 362,
+  "rating_count": 361,
   "gprice": "$$$$"
  },
  {
@@ -8397,7 +8364,7 @@
   "lng": 121.5284166,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "聯永臨沂停車場",
@@ -8433,7 +8400,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 717,
+  "rating_count": 719,
   "gprice": "$$"
  },
  {
@@ -8451,7 +8418,7 @@
   "lng": 120.99516670000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -8485,7 +8452,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 4685,
+  "rating_count": 4689,
   "gprice": "$$"
  },
  {
@@ -8503,7 +8470,7 @@
   "lng": 121.30103969999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "大白鯊海鮮停車 ️",
@@ -8563,7 +8530,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3625,
+  "rating_count": 3627,
   "gprice": "$$$"
  },
  {
@@ -8581,7 +8548,7 @@
   "lng": 121.5059366,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-新和庭園站",
@@ -8621,7 +8588,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 683,
+  "rating_count": 686,
   "gprice": "$"
  },
  {
@@ -8639,7 +8606,7 @@
   "lng": 121.7525556,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 宜蘭康樂路停車場",
@@ -8679,7 +8646,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1377,
+  "rating_count": 1378,
   "gprice": null
  },
  {
@@ -8697,7 +8664,7 @@
   "lng": 121.50652909999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "博客停車-台北南海場(臨停）",
@@ -8733,7 +8700,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1099,
+  "rating_count": 1100,
   "gprice": "$"
  },
  {
@@ -8751,7 +8718,7 @@
   "lng": 121.501742,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車停車場",
@@ -8791,7 +8758,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2421,
+  "rating_count": 2424,
   "gprice": null
  },
  {
@@ -8809,7 +8776,7 @@
   "lng": 121.55068899999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -8881,7 +8848,7 @@
   "lng": 121.22558640000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "豐上旅遊集團停車場（鴕鳥場）",
@@ -8941,7 +8908,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3430,
+  "rating_count": 3434,
   "gprice": "$$"
  },
  {
@@ -8959,7 +8926,7 @@
   "lng": 121.5143573,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "uTagGo 富山泉州街停車場",
@@ -8969,6 +8936,10 @@
    "m": 49
   },
   "hours": [
+   [
+    690,
+    1080
+   ],
    [
     3570,
     3960
@@ -8991,7 +8962,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2627,
+  "rating_count": 2629,
   "gprice": "$"
  },
  {
@@ -9009,7 +8980,7 @@
   "lng": 121.52372299999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "杭州南路大車停車格",
@@ -9077,7 +9048,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 9255,
+  "rating_count": 9259,
   "gprice": "$$"
  },
  {
@@ -9095,7 +9066,7 @@
   "lng": 121.52792050000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台北臨沂街停車場",
@@ -9131,7 +9102,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2466,
+  "rating_count": 2470,
   "gprice": "$"
  },
  {
@@ -9149,7 +9120,7 @@
   "lng": 121.52199329999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "富山停車-杭州南路停車場",
@@ -9185,7 +9156,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 779,
+  "rating_count": 780,
   "gprice": "$"
  },
  {
@@ -9203,7 +9174,7 @@
   "lng": 121.52667729999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 金山南路第3停車場",
@@ -9257,7 +9228,7 @@
   "lng": 121.21966870000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 龍潭中正路停車場",
@@ -9327,7 +9298,7 @@
   "lng": 121.50592440000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-新和庭園站",
@@ -9367,7 +9338,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 34988,
+  "rating_count": 35026,
   "gprice": null
  },
  {
@@ -9385,7 +9356,7 @@
   "lng": 121.5438727,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "道慈大樓停車場",
@@ -9455,7 +9426,7 @@
   "lng": 121.4958528,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 萬華夜市停車場",
@@ -9495,7 +9466,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2002,
+  "rating_count": 2006,
   "gprice": "$"
  },
  {
@@ -9513,7 +9484,7 @@
   "lng": 121.51482070000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "永和樂華停車場",
@@ -9549,7 +9520,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 294,
+  "rating_count": 295,
   "gprice": "$"
  },
  {
@@ -9567,7 +9538,7 @@
   "lng": 121.7391218,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "基隆火車站南站停車場",
@@ -9617,7 +9588,7 @@
   "lng": 121.73879689999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "基隆火車站南站停車場",
@@ -9653,7 +9624,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1469,
+  "rating_count": 1476,
   "gprice": "$"
  },
  {
@@ -9671,7 +9642,7 @@
   "lng": 121.74578500000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "信二立體停車場",
@@ -9707,7 +9678,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3935,
+  "rating_count": 3940,
   "gprice": "$"
  },
  {
@@ -9725,7 +9696,7 @@
   "lng": 121.53146389999999,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4,
@@ -9747,7 +9718,7 @@
   "lng": 121.52924379999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "蘭雅公園地下停車場（2電位）",
@@ -9807,7 +9778,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 786,
+  "rating_count": 794,
   "gprice": "$$"
  },
  {
@@ -9825,7 +9796,7 @@
   "lng": 121.5275642,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Hi PARKING 台北德行東路停車場",
@@ -9857,7 +9828,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4531,
+  "rating_count": 4547,
   "gprice": "$$"
  },
  {
@@ -9875,7 +9846,7 @@
   "lng": 121.74161269999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "博愛地下停車場",
@@ -9917,7 +9888,7 @@
   "lng": 121.7360913,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "基隆市仁愛區行政大樓公有停車場",
@@ -9953,7 +9924,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 572,
+  "rating_count": 573,
   "gprice": "$$"
  },
  {
@@ -9971,7 +9942,7 @@
   "lng": 121.560715,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "USPACE台新人壽大樓",
@@ -10007,7 +9978,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 4006,
+  "rating_count": 4007,
   "gprice": "$"
  },
  {
@@ -10025,7 +9996,7 @@
   "lng": 121.3851818,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "長揚停車場（林口肱瑞站）",
@@ -10065,7 +10036,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 959,
+  "rating_count": 960,
   "gprice": "$$$"
  },
  {
@@ -10083,7 +10054,7 @@
   "lng": 121.69056099999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "野柳海洋世界停車場",
@@ -10123,7 +10094,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 5094,
+  "rating_count": 5106,
   "gprice": "$$$"
  },
  {
@@ -10141,7 +10112,7 @@
   "lng": 121.5105912,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "應安168停車聯盟 (永樂室內停車場)",
@@ -10177,7 +10148,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 584,
+  "rating_count": 585,
   "gprice": null
  },
  {
@@ -10195,7 +10166,7 @@
   "lng": 121.51095280000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -10249,7 +10220,7 @@
   "lng": 121.51275419999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "延平第一停車場",
@@ -10285,7 +10256,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3199,
+  "rating_count": 3201,
   "gprice": "$"
  },
  {
@@ -10303,7 +10274,7 @@
   "lng": 121.55389729999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-延吉場(僅提供月租)",
@@ -10339,7 +10310,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2560,
+  "rating_count": 2573,
   "gprice": "$$$"
  },
  {
@@ -10357,7 +10328,7 @@
   "lng": 121.5329149,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 天母傑仕堡站",
@@ -10393,7 +10364,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 162,
+  "rating_count": 163,
   "gprice": "$"
  },
  {
@@ -10411,7 +10382,7 @@
   "lng": 121.5293109,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "士東市場停車場",
@@ -10465,7 +10436,7 @@
   "lng": 121.54246429999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "茂園台菜",
@@ -10533,7 +10504,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1583,
+  "rating_count": 1585,
   "gprice": "$$$"
  },
  {
@@ -10551,7 +10522,7 @@
   "lng": 121.52806799999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "地下停車場",
@@ -10619,7 +10590,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3036,
+  "rating_count": 3043,
   "gprice": "$$$$"
  },
  {
@@ -10637,7 +10608,7 @@
   "lng": 121.52665799999998,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4.5,
@@ -10659,7 +10630,7 @@
   "lng": 121.5328382,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新光三越台北天母店地下停車場",
@@ -10713,7 +10684,7 @@
   "lng": 121.5318035,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-天母全聯2站",
@@ -10763,7 +10734,7 @@
   "lng": 121.5302662,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "安婷停車場",
@@ -10831,7 +10802,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1677,
+  "rating_count": 1681,
   "gprice": "$$$"
  },
  {
@@ -10849,7 +10820,7 @@
   "lng": 121.77200939999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "ViVi Park宜蘭礁溪停車場",
@@ -10889,7 +10860,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 3906,
+  "rating_count": 3910,
   "gprice": "$"
  },
  {
@@ -10907,7 +10878,7 @@
   "lng": 121.53181169999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-天母全聯2站",
@@ -10947,7 +10918,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 695,
+  "rating_count": 696,
   "gprice": "$$"
  },
  {
@@ -10965,7 +10936,7 @@
   "lng": 121.53287019999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-天母全聯2站",
@@ -11019,11 +10990,11 @@
   "lng": 121.54830860000001,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4.4,
-  "rating_count": 2254,
+  "rating_count": 2253,
   "gprice": "$$$$"
  },
  {
@@ -11041,7 +11012,7 @@
   "lng": 121.5156986,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 重慶南路三段停車場",
@@ -11101,7 +11072,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2098,
+  "rating_count": 2099,
   "gprice": "$"
  },
  {
@@ -11119,7 +11090,7 @@
   "lng": 121.1296351,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -11179,7 +11150,7 @@
   "lng": 121.5118542,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場（星聚點KTV台北旗艦館）",
@@ -11247,7 +11218,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 537,
+  "rating_count": 538,
   "gprice": "$$$$"
  },
  {
@@ -11265,7 +11236,7 @@
   "lng": 121.5178049,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Hi PARKING 福港街平面停車場",
@@ -11289,7 +11260,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 636,
+  "rating_count": 639,
   "gprice": "$$$"
  },
  {
@@ -11307,7 +11278,7 @@
   "lng": 121.51957100000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "赤峰街機車停車場",
@@ -11347,7 +11318,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1411,
+  "rating_count": 1412,
   "gprice": null
  },
  {
@@ -11365,7 +11336,7 @@
   "lng": 121.5194801,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "承德機車停車場",
@@ -11419,7 +11390,7 @@
   "lng": 121.51165220000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-民族西站",
@@ -11455,7 +11426,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 4448,
+  "rating_count": 4457,
   "gprice": "$"
  },
  {
@@ -11473,7 +11444,7 @@
   "lng": 121.56180379999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "民生社區中心地下停車場",
@@ -11531,7 +11502,7 @@
   "lng": 121.5344653,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Dafeng Park Parking Lot",
@@ -11571,7 +11542,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2159,
+  "rating_count": 2164,
   "gprice": "$$$"
  },
  {
@@ -11589,7 +11560,7 @@
   "lng": 121.5185362,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "富山停車 - 南門市場地下停車場",
@@ -11625,7 +11596,7 @@
    ]
   ],
   "rating": 3.7,
-  "rating_count": 16615,
+  "rating_count": 16617,
   "gprice": "$"
  },
  {
@@ -11643,7 +11614,7 @@
   "lng": 121.52900939999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "天裔大廈停車場",
@@ -11721,7 +11692,7 @@
   "lng": 121.5248433,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "墾海停車場",
@@ -11757,7 +11728,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 24623,
+  "rating_count": 24679,
   "gprice": "$"
  },
  {
@@ -11775,7 +11746,7 @@
   "lng": 121.52299380000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "仁愛樸樂林森南路停車場",
@@ -11811,7 +11782,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 4691,
+  "rating_count": 4693,
   "gprice": "$$"
  },
  {
@@ -11829,7 +11800,7 @@
   "lng": 121.5303624,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "安婷停車場",
@@ -11869,7 +11840,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 8012,
+  "rating_count": 8021,
   "gprice": "$$"
  },
  {
@@ -11887,7 +11858,7 @@
   "lng": 121.52650009999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Hi PARKING 台北德行東路停車場",
@@ -11927,7 +11898,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 2521,
+  "rating_count": 2528,
   "gprice": "$"
  },
  {
@@ -11945,7 +11916,7 @@
   "lng": 121.53144449999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-大葉高島屋場",
@@ -12013,7 +11984,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 672,
+  "rating_count": 674,
   "gprice": "$$$$"
  },
  {
@@ -12031,7 +12002,7 @@
   "lng": 121.53040539999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新長越天玉街停車場",
@@ -12058,6 +12029,10 @@
     6840
    ],
    [
+    7980,
+    8280
+   ],
+   [
     9420,
     9720
    ]
@@ -12081,7 +12056,7 @@
   "lng": 121.51610509999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "通通停西安街停車場",
@@ -12127,7 +12102,7 @@
   "lng": 121.51805560000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "正好停-振華公園地下停車場",
@@ -12163,7 +12138,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1818,
+  "rating_count": 1819,
   "gprice": "$"
  },
  {
@@ -12181,7 +12156,7 @@
   "lng": 121.56886469999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Hi PARKING 台北永吉路停車場",
@@ -12239,7 +12214,7 @@
   "lng": 121.53387809999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新光三越台北天母店地下停車場",
@@ -12307,7 +12282,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 408,
+  "rating_count": 409,
   "gprice": "$$$$"
  },
  {
@@ -12325,7 +12300,7 @@
   "lng": 121.5103967,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "石牌陽信大樓停車場",
@@ -12361,7 +12336,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1817,
+  "rating_count": 1821,
   "gprice": "$"
  },
  {
@@ -12379,7 +12354,7 @@
   "lng": 121.53972460000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "收費停車場",
@@ -12415,7 +12390,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2443,
+  "rating_count": 2449,
   "gprice": "$$$"
  },
  {
@@ -12433,7 +12408,7 @@
   "lng": 121.55251070000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "松山新城第四區管理會附設公共停車場",
@@ -12485,7 +12460,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1156,
+  "rating_count": 1157,
   "gprice": "$$$$"
  },
  {
@@ -12503,7 +12478,7 @@
   "lng": 121.4698697,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "文強停車-板橋莒光路停車場",
@@ -12555,7 +12530,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3262,
+  "rating_count": 3269,
   "gprice": "$$"
  },
  {
@@ -12573,7 +12548,7 @@
   "lng": 121.0575692,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 3.9,
@@ -12595,7 +12570,7 @@
   "lng": 121.5112314,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "宏達昌吉停車場",
@@ -12631,7 +12606,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 5472,
+  "rating_count": 5471,
   "gprice": "$"
  },
  {
@@ -12649,7 +12624,7 @@
   "lng": 121.61550240000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "市民八停車場",
@@ -12685,7 +12660,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4933,
+  "rating_count": 4941,
   "gprice": "$"
  },
  {
@@ -12703,7 +12678,7 @@
   "lng": 121.27666130000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "鐵樂士精緻旅遊",
@@ -12739,7 +12714,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 1550,
+  "rating_count": 1552,
   "gprice": "$"
  },
  {
@@ -12757,7 +12732,7 @@
   "lng": 121.52556609999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 士林福德路停車場",
@@ -12797,7 +12772,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 2693,
+  "rating_count": 2701,
   "gprice": "$$"
  },
  {
@@ -12815,7 +12790,7 @@
   "lng": 121.5421273,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "USPACE共享車位（南京復興）",
@@ -12851,7 +12826,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 756,
+  "rating_count": 757,
   "gprice": null
  },
  {
@@ -12869,7 +12844,7 @@
   "lng": 121.52293279999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-天津場",
@@ -12905,7 +12880,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 1345,
+  "rating_count": 1346,
   "gprice": "$"
  },
  {
@@ -12923,7 +12898,7 @@
   "lng": 121.49950109999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-三重自強站",
@@ -12975,7 +12950,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 801,
+  "rating_count": 802,
   "gprice": "$"
  },
  {
@@ -12993,7 +12968,7 @@
   "lng": 121.521951,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "24TPS永固便利(林森三)",
@@ -13033,7 +13008,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 3971,
+  "rating_count": 3978,
   "gprice": "$$"
  },
  {
@@ -13069,7 +13044,7 @@
   "lng": 121.63343849999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "烏咪咖啡車及魔幻歐迪咖啡車停車場",
@@ -13109,7 +13084,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 819,
+  "rating_count": 822,
   "gprice": "$"
  },
  {
@@ -13127,7 +13102,7 @@
   "lng": 121.53242110000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-仁愛新生2站",
@@ -13167,7 +13142,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 8518,
+  "rating_count": 8530,
   "gprice": "$$$"
  },
  {
@@ -13185,7 +13160,7 @@
   "lng": 121.53032489999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 美侖商旅停車場",
@@ -13253,7 +13228,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2915,
+  "rating_count": 2918,
   "gprice": "$$$"
  },
  {
@@ -13271,7 +13246,7 @@
   "lng": 121.5308643,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "竹子湖停車",
@@ -13307,7 +13282,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 6218,
+  "rating_count": 6236,
   "gprice": "$$$"
  },
  {
@@ -13325,7 +13300,7 @@
   "lng": 121.52553999999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-晴光商圈場",
@@ -13361,7 +13336,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 3930,
+  "rating_count": 3938,
   "gprice": "$"
  },
  {
@@ -13379,7 +13354,7 @@
   "lng": 121.5256455,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-林森站",
@@ -13407,7 +13382,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 3118,
+  "rating_count": 3125,
   "gprice": "$$"
  },
  {
@@ -13425,7 +13400,7 @@
   "lng": 121.5383033,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4.4,
@@ -13447,7 +13422,7 @@
   "lng": 121.7387364,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "基隆火車站南站停車場",
@@ -13479,7 +13454,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 643,
+  "rating_count": 644,
   "gprice": "$"
  },
  {
@@ -13497,7 +13472,7 @@
   "lng": 121.7393137,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "基隆火車站南站停車場",
@@ -13524,10 +13499,6 @@
     6210
    ],
    [
-    6420,
-    6930
-   ],
-   [
     7860,
     8370
    ],
@@ -13537,7 +13508,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 5241,
+  "rating_count": 5251,
   "gprice": "$"
  },
  {
@@ -13555,7 +13526,7 @@
   "lng": 120.9244702,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "紙教堂停車場",
@@ -13611,7 +13582,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1502,
+  "rating_count": 1503,
   "gprice": "$$$"
  },
  {
@@ -13629,7 +13600,7 @@
   "lng": 120.97264390000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "汽車",
@@ -13697,7 +13668,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 8169,
+  "rating_count": 8172,
   "gprice": "$$$"
  },
  {
@@ -13715,7 +13686,7 @@
   "lng": 120.7434107,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "恆春郵局站停車場",
@@ -13775,7 +13746,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1894,
+  "rating_count": 1897,
   "gprice": "$$$"
  },
  {
@@ -13793,7 +13764,7 @@
   "lng": 120.7434107,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "恆春郵局站停車場",
@@ -13853,7 +13824,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1894,
+  "rating_count": 1897,
   "gprice": "$$$"
  },
  {
@@ -13871,7 +13842,7 @@
   "lng": 121.3454814,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "翔紘挖土機車場",
@@ -13900,7 +13871,7 @@
   "lng": 121.42652819999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "凌雲禪寺香客專用停車場",
@@ -13960,7 +13931,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 4369,
+  "rating_count": 4375,
   "gprice": "$$$"
  },
  {
@@ -13978,7 +13949,7 @@
   "lng": 121.55648749999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-新高場",
@@ -14046,7 +14017,7 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 4518,
+  "rating_count": 4520,
   "gprice": "$$$"
  },
  {
@@ -14064,7 +14035,7 @@
   "lng": 121.4631804,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 全聯新莊幸福東店停車場",
@@ -14142,7 +14113,7 @@
   "lng": 121.3841867,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 林口中山路停車場",
@@ -14196,7 +14167,7 @@
   "lng": 121.52482930000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "墾海停車場",
@@ -14252,7 +14223,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2042,
+  "rating_count": 2043,
   "gprice": "$$$"
  },
  {
@@ -14270,7 +14241,7 @@
   "lng": 121.5939226,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "捷運昆陽站機車停車場",
@@ -14348,7 +14319,7 @@
   "lng": 121.77229330000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "順意食品五金生活館",
@@ -14394,7 +14365,7 @@
   "lng": 121.75269960000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-宜蘭中山站",
@@ -14448,7 +14419,7 @@
   "lng": 121.7515149,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "勝揚實業 西後街停車場",
@@ -14488,7 +14459,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 190,
+  "rating_count": 191,
   "gprice": "$"
  },
  {
@@ -14506,7 +14477,7 @@
   "lng": 121.23081839999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": null,
   "hours": [
@@ -14540,7 +14511,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1322,
+  "rating_count": 1324,
   "gprice": "$$"
  },
  {
@@ -14558,7 +14529,7 @@
   "lng": 121.5825653,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "花蓮果菜市場專屬停車場",
@@ -14612,7 +14583,7 @@
   "lng": 121.4638634,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "永發室內機車停車場",
@@ -14652,7 +14623,7 @@
    ]
   ],
   "rating": 3.5,
-  "rating_count": 194,
+  "rating_count": 196,
   "gprice": "$$"
  },
  {
@@ -14695,7 +14666,7 @@
   "lng": 121.75348669999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 宜蘭康樂路停車場",
@@ -14735,7 +14706,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 737,
+  "rating_count": 741,
   "gprice": "$"
  },
  {
@@ -14753,7 +14724,7 @@
   "lng": 121.28961149999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "大古山福山宮廣場｜觀景台｜停車場",
@@ -14811,7 +14782,7 @@
   "lng": 121.55540049999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "通化停車場",
@@ -14851,7 +14822,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3960,
+  "rating_count": 3966,
   "gprice": "$"
  },
  {
@@ -14869,7 +14840,7 @@
   "lng": 121.42586,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 淡水淡海路停車場",
@@ -14909,7 +14880,7 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 29258,
+  "rating_count": 29270,
   "gprice": "$$"
  },
  {
@@ -14927,7 +14898,7 @@
   "lng": 121.75600389999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Hi PARKING 宜蘭中央市場停車場",
@@ -14981,7 +14952,7 @@
   "lng": 121.581159,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "忠孝詠吉停車場",
@@ -15039,7 +15010,7 @@
   "lng": 121.6353008,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "月租停車場",
@@ -15075,7 +15046,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 6685,
+  "rating_count": 6688,
   "gprice": "$$$"
  },
  {
@@ -15093,7 +15064,7 @@
   "lng": 121.4763499,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新北市新生活促進會",
@@ -15145,7 +15116,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 5961,
+  "rating_count": 5966,
   "gprice": "$$"
  },
  {
@@ -15163,7 +15134,7 @@
   "lng": 121.75261269999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-宜蘭中山站",
@@ -15199,7 +15170,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1074,
+  "rating_count": 1076,
   "gprice": "$"
  },
  {
@@ -15217,7 +15188,7 @@
   "lng": 121.5411541,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "售．租/室內/龍江一路發",
@@ -15228,12 +15199,12 @@
   },
   "hours": [
    [
-    3420,
-    3180
+    0,
+    10080
    ]
   ],
   "rating": 3.5,
-  "rating_count": 6793,
+  "rating_count": 6797,
   "gprice": "$"
  },
  {
@@ -15251,7 +15222,7 @@
   "lng": 121.43911629999998,
   "status": "CLOSED_TEMPORARILY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "淡水區中正市場機車停車場",
@@ -15262,7 +15233,7 @@
   },
   "hours": null,
   "rating": 4.1,
-  "rating_count": 2346,
+  "rating_count": 2347,
   "gprice": "$"
  },
  {
@@ -15280,7 +15251,7 @@
   "lng": 121.5325808,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機械停車位",
@@ -15316,7 +15287,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 7158,
+  "rating_count": 7164,
   "gprice": "$"
  },
  {
@@ -15334,7 +15305,7 @@
   "lng": 121.51227180000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Alife武昌街USPACE停車場",
@@ -15370,7 +15341,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 340,
+  "rating_count": 342,
   "gprice": "$"
  },
  {
@@ -15388,7 +15359,7 @@
   "lng": 121.53941230000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Club 63專屬停車場",
@@ -15428,7 +15399,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 8432,
+  "rating_count": 8440,
   "gprice": "$$$"
  },
  {
@@ -15446,7 +15417,7 @@
   "lng": 121.73989519999999,
   "status": "CLOSED_TEMPORARILY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -15457,7 +15428,7 @@
   },
   "hours": null,
   "rating": 4.2,
-  "rating_count": 9214,
+  "rating_count": 9216,
   "gprice": "$"
  },
  {
@@ -15475,7 +15446,7 @@
   "lng": 121.53140400000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "灣塔自行車道 1.2km 自行車停車處",
@@ -15515,7 +15486,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 9808,
+  "rating_count": 9816,
   "gprice": "$"
  },
  {
@@ -15533,7 +15504,7 @@
   "lng": 121.53335240000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "機車與大型重型機車共用格位範圍",
@@ -15569,7 +15540,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3949,
+  "rating_count": 3960,
   "gprice": null
  },
  {
@@ -15587,7 +15558,7 @@
   "lng": 121.28893590000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "大古山福山宮廣場｜觀景台｜停車場",
@@ -15627,7 +15598,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 5881,
+  "rating_count": 5890,
   "gprice": "$$"
  },
  {
@@ -15645,7 +15616,7 @@
   "lng": 121.43763729999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "文強淡水新民停車場",
@@ -15681,7 +15652,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3884,
+  "rating_count": 3891,
   "gprice": "$"
  },
  {
@@ -15699,7 +15670,7 @@
   "lng": 121.52191270000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "成功高中運動中心",
@@ -15768,7 +15739,7 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 25674,
+  "rating_count": 25693,
   "gprice": "$$"
  },
  {
@@ -15786,7 +15757,7 @@
   "lng": 121.52176709999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台北喜來登酒店停車塔",
@@ -15842,7 +15813,7 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 1507,
+  "rating_count": 1508,
   "gprice": "$"
  },
  {
@@ -15860,7 +15831,7 @@
   "lng": 121.50574410000002,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-昆明站",
@@ -15920,8 +15891,8 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 7642,
-  "gprice": "$$"
+  "rating_count": 7649,
+  "gprice": "$$$"
  },
  {
   "name": "信利號阿塗貓耳朵",
@@ -15938,7 +15909,7 @@
   "lng": 121.75244599999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "泰豐停車場（月租停車場）",
@@ -15974,7 +15945,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 806,
+  "rating_count": 807,
   "gprice": "$"
  },
  {
@@ -15992,7 +15963,7 @@
   "lng": 121.5314104,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "新生北路高架橋下停車場 P2",
@@ -16028,7 +15999,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1419,
+  "rating_count": 1421,
   "gprice": "$"
  },
  {
@@ -16046,7 +16017,7 @@
   "lng": 121.86158479999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "水湳洞停車場",
@@ -16070,7 +16041,7 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1456,
+  "rating_count": 1461,
   "gprice": "$$$"
  },
  {
@@ -16088,7 +16059,7 @@
   "lng": 121.4596379,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "板橋金站停車場",
@@ -16156,7 +16127,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2422,
+  "rating_count": 2425,
   "gprice": "$$$"
  },
  {
@@ -16174,7 +16145,7 @@
   "lng": 121.55258289999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "富邦金融中心停車場",
@@ -16232,7 +16203,7 @@
   "lng": 121.52515450000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "客家文化主題園區停車場",
@@ -16261,7 +16232,7 @@
   "lng": 121.7398384,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "停車場",
@@ -16293,7 +16264,7 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2788,
+  "rating_count": 2790,
   "gprice": "$"
  },
  {
@@ -16311,7 +16282,7 @@
   "lng": 121.43861039999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "日月亭淡水三民 uTagGo",
@@ -16381,7 +16352,7 @@
   "lng": 121.51719349999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "壹車房_站前停車場",
@@ -16421,7 +16392,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 7672,
+  "rating_count": 7675,
   "gprice": "$$$"
  },
  {
@@ -16439,7 +16410,7 @@
   "lng": 121.49806729999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-三重自強站",
@@ -16479,7 +16450,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1123,
+  "rating_count": 1125,
   "gprice": "$$"
  },
  {
@@ -16497,7 +16468,7 @@
   "lng": 121.52627419999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "捷運士林站橋下空間機車停車場",
@@ -16555,7 +16526,7 @@
   "lng": 121.7698251,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "礁溪國小地下停車場",
@@ -16591,7 +16562,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 19376,
+  "rating_count": 19393,
   "gprice": "$"
  },
  {
@@ -16609,7 +16580,7 @@
   "lng": 121.54977789999998,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Upark 停車場(敦化南路)",
@@ -16677,7 +16648,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2287,
+  "rating_count": 2288,
   "gprice": "$$$"
  },
  {
@@ -16695,7 +16666,7 @@
   "lng": 121.77145600000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 宜蘭礁溪站",
@@ -16735,7 +16706,7 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 2429,
+  "rating_count": 2432,
   "gprice": "$"
  },
  {
@@ -16753,7 +16724,7 @@
   "lng": 121.51556670000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "中興麗園B區停車場",
@@ -16807,7 +16778,7 @@
   "lng": 121.4402777,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "淡水區中正市場機車停車場",
@@ -16865,7 +16836,7 @@
   "lng": 121.51154509999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "嘟嘟房停車場-捷運大橋頭(機車)站",
@@ -16919,7 +16890,7 @@
   "lng": 121.43948189999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "淡水區中正市場機車停車場",
@@ -16959,7 +16930,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2729,
+  "rating_count": 2734,
   "gprice": "$"
  },
  {
@@ -16977,7 +16948,7 @@
   "lng": 121.53613379999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "順康停車場",
@@ -16992,18 +16963,6 @@
     1020
    ],
    [
-    3390,
-    3900
-   ],
-   [
-    4830,
-    5340
-   ],
-   [
-    6270,
-    6780
-   ],
-   [
     7710,
     8220
    ],
@@ -17013,7 +16972,7 @@
    ]
   ],
   "rating": 3.6,
-  "rating_count": 2212,
+  "rating_count": 2217,
   "gprice": null
  },
  {
@@ -17031,7 +16990,7 @@
   "lng": 120.6221231,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "永福路停車場",
@@ -17085,7 +17044,7 @@
   "lng": 121.52231739999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "仁愛樸樂林森南路停車場",
@@ -17121,7 +17080,7 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1088,
+  "rating_count": 1091,
   "gprice": "$"
  },
  {
@@ -17139,7 +17098,7 @@
   "lng": 121.45662279999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "宏達淡水停車場",
@@ -17175,7 +17134,7 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 3360,
+  "rating_count": 3361,
   "gprice": "$"
  },
  {
@@ -17193,7 +17152,7 @@
   "lng": 121.49792009999999,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "Times 梧州街停車場",
@@ -17251,7 +17210,7 @@
   "lng": 121.52688339999997,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "台灣聯通停車場-醒吾場",
@@ -17287,7 +17246,7 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2103,
+  "rating_count": 2109,
   "gprice": "$"
  },
  {
@@ -17305,7 +17264,7 @@
   "lng": 121.6060347,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "CITY PARKING 城市車旅停車場 新港站",
@@ -17391,7 +17350,7 @@
   "lng": 121.53334889999998,
   "status": "CLOSED_PERMANENTLY",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "hours": null,
   "rating": 4.3,
@@ -17413,7 +17372,7 @@
   "lng": 121.51542680000001,
   "status": "OPERATIONAL",
   "nomatch": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-23",
   "reviewed": true,
   "parking": {
    "name": "來來停車場-寧夏場",
@@ -17449,7 +17408,7 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1284,
+  "rating_count": 1287,
   "gprice": "$"
  }
 ]

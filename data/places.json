@@ -17317,5 +17317,150 @@
   "rating": 4.1,
   "rating_count": 1290,
   "gprice": "$"
+ },
+ {
+  "name": "黃福龍脆皮蔥油餅",
+  "region": "台北大同區",
+  "type": "餐廳",
+  "occ": "一個人",
+  "price": "$",
+  "note": "",
+  "url": "https://www.google.com/maps/place/%E9%BB%83%E7%A6%8F%E9%BE%8D%E8%84%86%E7%9A%AE%E8%94%A5%E6%B2%B9%E9%A4%85/data=!4m2!3m1!1s0x3442a96d3b826f2d:0xcd32c751ba760aab",
+  "pid": "ChIJLW-CO22pQjQRqwp2ulHHMs0",
+  "gname": "黃福龍脆皮蔥油餅",
+  "addr": "103臺北市大同區太原路23巷5號1樓",
+  "lat": 25.0503921,
+  "lng": 121.51552269999999,
+  "status": "OPERATIONAL",
+  "nomatch": false,
+  "checked": "2026-12-04",
+  "reviewed": true,
+  "parking": {
+   "name": "廣德利停車場",
+   "pid": "ChIJP86wPm2pQjQRM8xrtgcKuFo",
+   "lat": 25.049984,
+   "lng": 121.515405,
+   "m": 47
+  },
+  "hours": [
+   [
+    720,
+    1170
+   ],
+   [
+    3600,
+    4050
+   ],
+   [
+    5040,
+    5490
+   ],
+   [
+    6480,
+    6930
+   ],
+   [
+    7920,
+    8370
+   ],
+   [
+    9360,
+    9810
+   ]
+  ],
+  "rating": 4.2,
+  "rating_count": 814,
+  "gprice": "$"
+ },
+ {
+  "name": "種子行動咖啡車",
+  "region": "新北金山區",
+  "type": "咖啡",
+  "occ": "一個人、約會",
+  "price": "$$",
+  "note": "",
+  "url": "https://www.google.com/maps/place/%E7%A8%AE%E5%AD%90%E8%A1%8C%E5%8B%95%E5%92%96%E5%95%A1%E8%BB%8A/data=!4m2!3m1!1s0x345d4b3697a54595:0x78afeaa4b0e7b4c1",
+  "pid": "ChIJlUWllzZLXTQRwbTnsKTqr3g",
+  "gname": "種子行動咖啡車",
+  "addr": "208新北市金山區台2線38公里號+100",
+  "lat": 25.249114,
+  "lng": 121.63475129999999,
+  "status": "OPERATIONAL",
+  "nomatch": false,
+  "checked": "2026-12-04",
+  "reviewed": true,
+  "parking": {
+   "name": "跳石海岸瞭望平台小型車停車場",
+   "pid": "ChIJ8d-HUwBLXTQRRHrcY95d06c",
+   "lat": 25.248776,
+   "lng": 121.634292,
+   "m": 60
+  },
+  "hours": null,
+  "rating": 4.8,
+  "rating_count": 140,
+  "gprice": "$$"
+ },
+ {
+  "name": "榮生魚片",
+  "region": "基隆仁愛區",
+  "type": "餐廳",
+  "occ": "帶朋友",
+  "price": "$$$",
+  "note": "",
+  "url": "https://www.google.com/maps/place/%E6%A6%AE%E7%94%9F%E9%AD%9A%E7%89%87/data=!4m2!3m1!1s0x345d4e16a5600a8d:0x77304ed12527c8b8",
+  "pid": "ChIJjQpgpRZOXTQRuMgnJdFOMHc",
+  "gname": "榮生魚片",
+  "addr": "200基隆市仁愛區光華里成功一路118巷3弄2號",
+  "lat": 25.1278282,
+  "lng": 121.7373368,
+  "status": "OPERATIONAL",
+  "nomatch": false,
+  "checked": "2026-12-04",
+  "reviewed": true,
+  "parking": {
+   "name": "成功停車場",
+   "pid": "ChIJm6F7uRZOXTQRkmKVxmoH054",
+   "lat": 25.127676,
+   "lng": 121.737623,
+   "m": 33
+  },
+  "hours": [
+   [
+    660,
+    920
+   ],
+   [
+    970,
+    1200
+   ],
+   [
+    3540,
+    4110
+   ],
+   [
+    4980,
+    5550
+   ],
+   [
+    6420,
+    6990
+   ],
+   [
+    7860,
+    8430
+   ],
+   [
+    9300,
+    9560
+   ],
+   [
+    9610,
+    9840
+   ]
+  ],
+  "rating": 4.3,
+  "rating_count": 5461,
+  "gprice": "$$$"
  }
 ]

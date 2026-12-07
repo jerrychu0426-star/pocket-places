@@ -45,9 +45,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 4874,
+  "rating_count": 4886,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "隱食家（雙城街）",
@@ -107,9 +107,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 532,
+  "rating_count": 536,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "人和園",
@@ -185,9 +185,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2626,
+  "rating_count": 2630,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小酌之家",
@@ -239,9 +239,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 622,
-  "gprice": "$$$",
-  "checked": "2026-11-30"
+  "rating_count": 624,
+  "gprice": "$$$$",
+  "checked": "2026-12-07"
  },
  {
   "name": "軟食力",
@@ -289,9 +289,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2476,
+  "rating_count": 2480,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "黃記魯肉飯",
@@ -331,9 +331,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 6496,
+  "rating_count": 6514,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "有有1969【NEW】",
@@ -399,9 +399,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1771,
+  "rating_count": 1788,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小小樹食 (大安路)",
@@ -449,9 +449,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2774,
+  "rating_count": 2778,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "天下三絕",
@@ -527,9 +527,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3169,
+  "rating_count": 3177,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鼎泰豐 (信義路)",
@@ -577,9 +577,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 7355,
+  "rating_count": 7389,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "巷子龍家常菜",
@@ -647,9 +647,9 @@
    ]
   ],
   "rating": 3.9,
-  "rating_count": 842,
+  "rating_count": 844,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "杭州小籠湯包 (大安)",
@@ -725,9 +725,9 @@
    ]
   ],
   "rating": 3.8,
-  "rating_count": 9279,
+  "rating_count": 9295,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "Pàng 胖塔可",
@@ -775,9 +775,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1155,
+  "rating_count": 1161,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "Tableau by Craig Yang",
@@ -824,9 +824,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 198,
+  "rating_count": 197,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "金賞軒",
@@ -886,9 +886,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1158,
+  "rating_count": 1159,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "醉楓園小館",
@@ -956,9 +956,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1842,
+  "rating_count": 1846,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "雲川水月 蔬食餐酒館 Clavius",
@@ -1013,9 +1013,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 367,
+  "rating_count": 370,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "武田咖哩【NEW】",
@@ -1045,7 +1045,7 @@
    ],
    [
     2520,
-    2610
+    2670
    ],
    [
     3540,
@@ -1053,7 +1053,7 @@
    ],
    [
     3960,
-    4050
+    4110
    ],
    [
     4980,
@@ -1061,7 +1061,7 @@
    ],
    [
     5400,
-    5490
+    5550
    ],
    [
     6420,
@@ -1069,7 +1069,7 @@
    ],
    [
     6840,
-    6930
+    6990
    ],
    [
     7860,
@@ -1077,7 +1077,7 @@
    ],
    [
     8280,
-    8370
+    8430
    ],
    [
     9360,
@@ -1089,9 +1089,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 300,
+  "rating_count": 308,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "HUGH dessert dining",
@@ -1145,7 +1145,7 @@
   "rating": 4.5,
   "rating_count": 215,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "大橋頭老牌筒仔米糕",
@@ -1189,9 +1189,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 5479,
+  "rating_count": 5488,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "賣麵炎仔",
@@ -1239,9 +1239,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 6017,
+  "rating_count": 6029,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "祥和蔬食 (中正)",
@@ -1317,9 +1317,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1745,
+  "rating_count": 1750,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "雙月食品 (青島東路)",
@@ -1395,9 +1395,9 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 25807,
+  "rating_count": 25876,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "雄記蔥抓餅",
@@ -1437,9 +1437,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1010,
+  "rating_count": 1015,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "無名推車燒餅",
@@ -1487,9 +1487,9 @@
    ]
   ],
   "rating": 3.6,
-  "rating_count": 934,
+  "rating_count": 939,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "吾旺再季",
@@ -1533,9 +1533,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1121,
+  "rating_count": 1123,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "青嬌【NEW】",
@@ -1580,10 +1580,10 @@
     9900
    ]
   ],
-  "rating": 4.1,
-  "rating_count": 792,
+  "rating": 4,
+  "rating_count": 804,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小王煮瓜",
@@ -1627,9 +1627,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 14719,
+  "rating_count": 14743,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "源芳刈包",
@@ -1673,9 +1673,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3042,
+  "rating_count": 3052,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "一甲子餐飲",
@@ -1719,9 +1719,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 7089,
+  "rating_count": 7103,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "老山東牛肉家常麵店",
@@ -1769,9 +1769,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 5978,
+  "rating_count": 6003,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "蘇來傳",
@@ -1814,9 +1814,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2269,
+  "rating_count": 2282,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "心潮飯店",
@@ -1864,9 +1864,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3533,
+  "rating_count": 3542,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "開囍",
@@ -1940,9 +1940,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 979,
+  "rating_count": 991,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鍾家原上海生煎包",
@@ -1986,9 +1986,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1765,
+  "rating_count": 1771,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "番紅花印度美饌",
@@ -2060,9 +2060,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1714,
+  "rating_count": 1717,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "松竹園",
@@ -2138,9 +2138,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 6608,
+  "rating_count": 6631,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "蓮霧腳羊肉湯",
@@ -2183,9 +2183,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 448,
+  "rating_count": 449,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿美飯店",
@@ -2245,9 +2245,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2278,
+  "rating_count": 2280,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "福泰飯桌第三代",
@@ -2303,9 +2303,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1333,
+  "rating_count": 1335,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "落成米糕",
@@ -2345,9 +2345,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2385,
+  "rating_count": 2399,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "博仁堂",
@@ -2395,9 +2395,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1291,
+  "rating_count": 1292,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小公園擔仔麵",
@@ -2437,9 +2437,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1380,
+  "rating_count": 1382,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "一味品",
@@ -2483,9 +2483,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 4112,
+  "rating_count": 4122,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿星鹹粥",
@@ -2529,9 +2529,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2913,
+  "rating_count": 2918,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "黃家蝦捲",
@@ -2550,6 +2550,10 @@
   "gurl": "https://maps.google.com/?cid=8184200463641085585&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "hours": [
    [
+    870,
+    1140
+   ],
+   [
     2310,
     2580
    ],
@@ -2560,12 +2564,16 @@
    [
     5190,
     5460
+   ],
+   [
+    6630,
+    6900
    ]
   ],
   "rating": 4.5,
-  "rating_count": 1839,
+  "rating_count": 1842,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "誠實鍋燒意麵",
@@ -2640,10 +2648,10 @@
     9840
    ]
   ],
-  "rating": 4.2,
-  "rating_count": 1795,
+  "rating": 4.1,
+  "rating_count": 1808,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "葉家小卷米粉",
@@ -2683,9 +2691,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 5437,
+  "rating_count": 5443,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "八寶彬圓仔惠",
@@ -2729,9 +2737,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3298,
+  "rating_count": 3303,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "(大菜市)",
@@ -2775,9 +2783,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 2159,
+  "rating_count": 2161,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "大勇街無名鹹粥",
@@ -2809,9 +2817,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3387,
+  "rating_count": 3389,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿文米粿",
@@ -2859,9 +2867,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2408,
+  "rating_count": 2417,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "吃麵吧",
@@ -2921,9 +2929,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1423,
+  "rating_count": 1424,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "三好一公道當歸鴨",
@@ -2969,7 +2977,7 @@
   "rating": 4.5,
   "rating_count": 238,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "添厚",
@@ -3037,9 +3045,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 481,
+  "rating_count": 485,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "竹記冬菜鴨【NEW】",
@@ -3089,9 +3097,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 404,
+  "rating_count": 405,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鮮蒸蝦仁肉圓",
@@ -3159,9 +3167,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1145,
+  "rating_count": 1146,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "葉桑生炒鴨肉焿",
@@ -3201,9 +3209,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 694,
+  "rating_count": 698,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "詹記-家常飯桌鮮魚湯【NEW】",
@@ -3261,9 +3269,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 215,
+  "rating_count": 217,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿興虱目魚",
@@ -3311,9 +3319,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 3002,
+  "rating_count": 3011,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "開元紅燒土魠魚羮",
@@ -3361,9 +3369,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3718,
+  "rating_count": 3729,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "尚好吃牛肉湯",
@@ -3415,9 +3423,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 961,
+  "rating_count": 963,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "西羅殿牛肉湯",
@@ -3457,9 +3465,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 5900,
+  "rating_count": 5926,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "好農家米糕",
@@ -3519,9 +3527,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 602,
+  "rating_count": 604,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "謝掌櫃",
@@ -3569,7 +3577,7 @@
    ],
    [
     7890,
-    8010
+    8025
    ],
    [
     8205,
@@ -3581,9 +3589,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 955,
+  "rating_count": 960,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "長盈海味屋",
@@ -3611,9 +3619,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 562,
+  "rating_count": 564,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "咩灣裡羊肉店【NEW】",
@@ -3679,9 +3687,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 573,
+  "rating_count": 577,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿爸の芋圓",
@@ -3728,9 +3736,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 6067,
+  "rating_count": 6075,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "客家小館",
@@ -3805,9 +3813,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3323,
+  "rating_count": 3326,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "宋朝",
@@ -3854,9 +3862,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1401,
+  "rating_count": 1411,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "永和佳香豆漿",
@@ -3899,9 +3907,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 460,
+  "rating_count": 462,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "上好雞肉",
@@ -3964,9 +3972,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 695,
+  "rating_count": 699,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "蔡家牛肉麵",
@@ -4001,9 +4009,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 890,
+  "rating_count": 896,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "大碗公當歸羊肉",
@@ -4046,9 +4054,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 2830,
+  "rating_count": 2833,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "葉家藥燉排骨",
@@ -4091,9 +4099,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2126,
+  "rating_count": 2133,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "店小二(大同北路)",
@@ -4136,9 +4144,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 6654,
+  "rating_count": 6665,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "光興腿庫",
@@ -4197,9 +4205,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2440,
+  "rating_count": 2451,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "珍品餐飲坊",
@@ -4216,18 +4224,6 @@
   "status": "OPERATIONAL",
   "gurl": "https://maps.google.com/?cid=13565607530227286371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "hours": [
-   [
-    630,
-    840
-   ],
-   [
-    960,
-    1170
-   ],
-   [
-    3420,
-    4050
-   ],
    [
     4950,
     5160
@@ -4262,9 +4258,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 983,
+  "rating_count": 984,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "賴岡山羊肉",
@@ -4307,9 +4303,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 4566,
+  "rating_count": 4574,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "山東小館",
@@ -4376,9 +4372,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 5059,
+  "rating_count": 5069,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "超人鱸魚",
@@ -4437,9 +4433,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2664,
+  "rating_count": 2671,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "新店北鴨鴨肉羹【NEW】",
@@ -4481,9 +4477,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2545,
+  "rating_count": 2546,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "碧潭橋頭鵝肉【NEW】",
@@ -4521,9 +4517,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 411,
+  "rating_count": 412,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "三姐妹農家樂",
@@ -4560,7 +4556,7 @@
   "rating": 4.6,
   "rating_count": 603,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿爸的客家菜【NEW】",
@@ -4626,9 +4622,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 825,
+  "rating_count": 828,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "北港蔡三代筒仔米糕",
@@ -4672,9 +4668,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 6468,
+  "rating_count": 6485,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小燉食室",
@@ -4742,9 +4738,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 567,
+  "rating_count": 570,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "牛老大涮牛肉（高雄總店）",
@@ -4808,9 +4804,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 3204,
+  "rating_count": 3209,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "昭明海產家庭料理",
@@ -4878,9 +4874,9 @@
    ]
   ],
   "rating": 3.6,
-  "rating_count": 398,
+  "rating_count": 400,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "前金肉燥飯",
@@ -4924,9 +4920,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 3009,
+  "rating_count": 3025,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "永筵小館",
@@ -4985,9 +4981,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 520,
+  "rating_count": 525,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "米院子油飯",
@@ -5007,29 +5003,29 @@
   "hours": [
    [
     3540,
-    3900
+    3960
    ],
    [
     4980,
-    5340
+    5400
    ],
    [
     6420,
-    6780
+    6840
    ],
    [
     7860,
-    8220
+    8280
    ],
    [
     9300,
-    9660
+    9720
    ]
   ],
   "rating": 4.7,
-  "rating_count": 1217,
+  "rating_count": 1219,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "春蘭割包",
@@ -5089,9 +5085,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2506,
+  "rating_count": 2514,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "泰元",
@@ -5134,6 +5130,10 @@
     4110
    ],
    [
+    4860,
+    5340
+   ],
+   [
     6480,
     6660
    ],
@@ -5159,9 +5159,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 955,
+  "rating_count": 965,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "菜粽李",
@@ -5209,9 +5209,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1156,
+  "rating_count": 1160,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "侯記鴨肉飯",
@@ -5255,9 +5255,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2772,
+  "rating_count": 2776,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "良佳豬腳",
@@ -5281,29 +5281,29 @@
    ],
    [
     2100,
-    2520
+    2580
    ],
    [
     3540,
-    3960
+    4020
    ],
    [
     6420,
-    6840
+    6900
    ],
    [
     7860,
-    8280
+    8340
    ],
    [
     9300,
-    9720
+    9780
    ]
   ],
-  "rating": 4.6,
-  "rating_count": 500,
+  "rating": 4.5,
+  "rating_count": 503,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "貳哥食堂",
@@ -5363,9 +5363,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 810,
+  "rating_count": 814,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "弘記肉燥飯舖",
@@ -5441,9 +5441,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 5685,
+  "rating_count": 5695,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "楊寶寶蒸餃（朝明路）",
@@ -5491,9 +5491,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 14243,
+  "rating_count": 14263,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "橋仔頭黃家肉燥飯",
@@ -5537,9 +5537,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 2770,
+  "rating_count": 2776,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "廖記米糕",
@@ -5589,7 +5589,7 @@
   "rating": 4.2,
   "rating_count": 601,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "湖東牛肉館",
@@ -5653,9 +5653,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 3445,
+  "rating_count": 3453,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "舊市羊肉（岡山）",
@@ -5703,9 +5703,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 6175,
-  "gprice": "$$",
-  "checked": "2026-11-30"
+  "rating_count": 6184,
+  "gprice": "$$$",
+  "checked": "2026-12-07"
  },
  {
   "name": "阿香的廚房",
@@ -5773,9 +5773,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2593,
+  "rating_count": 2596,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "秀明豬心冬粉",
@@ -5819,9 +5819,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1305,
+  "rating_count": 1307,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "東沐。食在【NEW】",
@@ -5879,9 +5879,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 1147,
+  "rating_count": 1156,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿坤麵",
@@ -5920,10 +5920,10 @@
     9450
    ]
   ],
-  "rating": 4.2,
-  "rating_count": 2259,
+  "rating": 4.3,
+  "rating_count": 2265,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "范記金之園",
@@ -5967,9 +5967,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 4827,
+  "rating_count": 4836,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "富鼎旺",
@@ -6037,9 +6037,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3479,
+  "rating_count": 3486,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "富貴亭",
@@ -6083,9 +6083,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1637,
+  "rating_count": 1639,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "醉月樓",
@@ -6133,9 +6133,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1393,
+  "rating_count": 1395,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "上海未名麵點",
@@ -6175,9 +6175,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2317,
+  "rating_count": 2324,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "繡球",
@@ -6221,9 +6221,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 911,
+  "rating_count": 918,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "富狀元豬腳",
@@ -6291,9 +6291,9 @@
    ]
   ],
   "rating": 3.6,
-  "rating_count": 3953,
+  "rating_count": 3961,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "夜間部爌肉飯",
@@ -6341,9 +6341,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 6054,
+  "rating_count": 6065,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "馨苑",
@@ -6391,9 +6391,9 @@
    ]
   ],
   "rating": 4.8,
-  "rating_count": 7279,
+  "rating_count": 7283,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "好菜",
@@ -6461,9 +6461,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2945,
+  "rating_count": 2949,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "功夫上海手工魚丸",
@@ -6530,9 +6530,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1078,
+  "rating_count": 1083,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "曙光居",
@@ -6553,7 +6553,7 @@
   "rating": 4.4,
   "rating_count": 599,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "可口牛肉麵",
@@ -6613,9 +6613,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2261,
+  "rating_count": 2270,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "裡小樓",
@@ -6675,9 +6675,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 434,
+  "rating_count": 440,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "羅家古早味",
@@ -6753,9 +6753,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1836,
+  "rating_count": 1841,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "滬舍餘味",
@@ -6803,9 +6803,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 3235,
+  "rating_count": 3239,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "牛稼莊",
@@ -6873,9 +6873,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2498,
+  "rating_count": 2499,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "台中肉員",
@@ -6923,9 +6923,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 10298,
+  "rating_count": 10313,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "彭城堂",
@@ -7001,9 +7001,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 5019,
+  "rating_count": 5027,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鳳記鵝肉老店",
@@ -7047,9 +7047,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1623,
+  "rating_count": 1625,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "老士官擀麵",
@@ -7093,9 +7093,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 2985,
+  "rating_count": 2999,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "貓的堅持",
@@ -7170,9 +7170,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 289,
+  "rating_count": 290,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "東門米粉攤",
@@ -7247,9 +7247,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2586,
+  "rating_count": 2590,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "菜園",
@@ -7324,9 +7324,9 @@
    ]
   ],
   "rating": 4.6,
-  "rating_count": 6503,
+  "rating_count": 6520,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "禾日香",
@@ -7393,9 +7393,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2125,
+  "rating_count": 2124,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "原味鴨肉麵",
@@ -7438,9 +7438,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 1550,
+  "rating_count": 1556,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "九添福牛肉麵館",
@@ -7487,9 +7487,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1093,
+  "rating_count": 1098,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "弄味小廚",
@@ -7548,9 +7548,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1117,
+  "rating_count": 1119,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鄒記菜包",
@@ -7597,9 +7597,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 939,
+  "rating_count": 950,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "春嬌粄條",
@@ -7638,9 +7638,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 718,
+  "rating_count": 722,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "季風Monsoon",
@@ -7657,9 +7657,9 @@
   "gurl": "https://maps.google.com/?cid=6774960395027427645&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "hours": null,
   "rating": 4.9,
-  "rating_count": 101,
+  "rating_count": 102,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "善菓堂",
@@ -7728,7 +7728,7 @@
   "rating": 4.5,
   "rating_count": 1202,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "首烏廚EAT",
@@ -7797,7 +7797,7 @@
   "rating": 4.5,
   "rating_count": 743,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "唐草園",
@@ -7815,6 +7815,14 @@
   "gurl": "https://maps.google.com/?cid=7137768334530396831&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "hours": [
    [
+    660,
+    870
+   ],
+   [
+    1020,
+    1230
+   ],
+   [
     2100,
     2310
    ],
@@ -7829,12 +7837,36 @@
    [
     3900,
     4110
+   ],
+   [
+    6420,
+    6630
+   ],
+   [
+    6780,
+    6990
+   ],
+   [
+    7860,
+    8070
+   ],
+   [
+    8220,
+    8430
+   ],
+   [
+    9300,
+    9510
+   ],
+   [
+    9660,
+    9870
    ]
   ],
   "rating": 4.4,
-  "rating_count": 831,
+  "rating_count": 834,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "ㄤ咕麵",
@@ -7877,9 +7909,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 11076,
+  "rating_count": 11102,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "鴻金食堂",
@@ -7946,9 +7978,9 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 432,
+  "rating_count": 433,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "晌午粄食",
@@ -7981,7 +8013,7 @@
   "rating": 4.6,
   "rating_count": 181,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "一哥炊粉",
@@ -8023,9 +8055,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 919,
+  "rating_count": 924,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "茂園",
@@ -8092,9 +8124,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3219,
+  "rating_count": 3220,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小品雅廚",
@@ -8141,9 +8173,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 2004,
+  "rating_count": 2013,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "好朋友涼麵",
@@ -8186,9 +8218,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 1742,
+  "rating_count": 1743,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "欣葉小聚",
@@ -8263,9 +8295,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2247,
+  "rating_count": 2249,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "木公麥麵",
@@ -8283,9 +8315,9 @@
   "gurl": "https://maps.google.com/?cid=6835440995006099841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "hours": null,
   "rating": 4.3,
-  "rating_count": 667,
+  "rating_count": 668,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "筑馨居",
@@ -8360,9 +8392,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 1726,
+  "rating_count": 1735,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "麥謎食驗室",
@@ -8382,7 +8414,7 @@
   "rating": 4.7,
   "rating_count": 331,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "東香台菜海味料理",
@@ -8457,9 +8489,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 765,
+  "rating_count": 768,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "白玉樓",
@@ -8532,10 +8564,10 @@
     9900
    ]
   ],
-  "rating": 4.5,
-  "rating_count": 1067,
+  "rating": 4.4,
+  "rating_count": 1074,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "賣塩順台菜",
@@ -8604,7 +8636,7 @@
   "rating": 4.1,
   "rating_count": 645,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "正宗鴨肉飯",
@@ -8624,10 +8656,6 @@
    [
     660,
     1230
-   ],
-   [
-    2100,
-    2670
    ],
    [
     3540,
@@ -8651,9 +8679,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 2521,
+  "rating_count": 2531,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "泰姬",
@@ -8729,7 +8757,7 @@
   "rating": 4.7,
   "rating_count": 4381,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "昶鴻麵點",
@@ -8748,7 +8776,7 @@
   "rating": 4.1,
   "rating_count": 689,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "都一處 (信義)",
@@ -8822,9 +8850,9 @@
    ]
   ],
   "rating": 4,
-  "rating_count": 3330,
+  "rating_count": 3332,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "清真中國牛肉麵食館 (大安)",
@@ -8890,9 +8918,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3919,
+  "rating_count": 3926,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "磐石坊",
@@ -8950,9 +8978,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 1075,
+  "rating_count": 1079,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "榮榮園",
@@ -9026,9 +9054,9 @@
    ]
   ],
   "rating": 4.1,
-  "rating_count": 3607,
+  "rating_count": 3612,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "麵鋪-芋頭米粉",
@@ -9068,7 +9096,7 @@
   "rating": 4.5,
   "rating_count": 406,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "元味料理",
@@ -9112,7 +9140,7 @@
   "rating": 4.4,
   "rating_count": 362,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "阿城鵝肉 (中山)",
@@ -9142,7 +9170,7 @@
    ],
    [
     5010,
-    6240
+    5520
    ],
    [
     6450,
@@ -9158,9 +9186,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 8039,
+  "rating_count": 8059,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "黑琵食堂",
@@ -9234,9 +9262,9 @@
    ]
   ],
   "rating": 4.5,
-  "rating_count": 1830,
+  "rating_count": 1837,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "永通虱目魚粥",
@@ -9298,9 +9326,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 3541,
+  "rating_count": 3545,
   "gprice": "$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "沁園春",
@@ -9374,9 +9402,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 4358,
+  "rating_count": 4360,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "咕嚕咕嚕原住民音樂餐廳",
@@ -9395,7 +9423,7 @@
   "rating": 4.4,
   "rating_count": 925,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "小初店",
@@ -9449,9 +9477,9 @@
    ]
   ],
   "rating": 4.4,
-  "rating_count": 2490,
+  "rating_count": 2497,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "沙卡燒酒雞餐館",
@@ -9489,9 +9517,9 @@
    ]
   ],
   "rating": 4.2,
-  "rating_count": 831,
+  "rating_count": 835,
   "gprice": "$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "Apis Grill",
@@ -9531,7 +9559,7 @@
   "rating": 4.6,
   "rating_count": 559,
   "gprice": null,
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "老新台菜 (九如二路)",
@@ -9605,9 +9633,9 @@
    ]
   ],
   "rating": 4.7,
-  "rating_count": 9469,
+  "rating_count": 9485,
   "gprice": "$$$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  },
  {
   "name": "老爺美食館 （鳳山）",
@@ -9673,8 +9701,8 @@
    ]
   ],
   "rating": 4.3,
-  "rating_count": 619,
+  "rating_count": 623,
   "gprice": "$$",
-  "checked": "2026-11-30"
+  "checked": "2026-12-07"
  }
 ]
